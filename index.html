@@ -5,7 +5,8 @@
 <head>
   <meta charset="utf-8" />
   <meta content="width=device-width, initial-scale=1.0" name="viewport" />
-  <title>Tan Hong Phong | Supply Chain Operational Excellence Portfolio</title>
+  <title>Tan Hong Phong | Manufacturing Digitalization Portfolio</title>
+  <meta name="description" content="Portfolio of Tan Hong Phong, a Logistics Technology undergraduate focused on supply chain operations, data analytics, and applied technology." />
   <link rel="icon" type="image/png" href="Gemini_Generated_Image_xypq5xxypq5xxypq-removebg-preview.png">
   <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
   <link
@@ -142,21 +143,13 @@
       border: 2px solid #4c6456;
     }
 
-    .project-card[data-project="scmission-sota"] {
-      order: -2;
-    }
 
-    .project-card[data-project="food-supply-chain"] {
-      order: -1;
-    }
 
-    .project-card[data-project="bird-nest"] {
-      order: 0;
-    }
 
-    .project-card[data-project="picking-robot"] {
-      order: 1;
-    }
+
+
+
+
 
     .project-slide {
       display: none !important;
@@ -199,6 +192,38 @@
         flex-basis: 16rem !important;
       }
     }
+    .project-card .project-card-strip {
+      flex: 0 0 30%;
+      width: 30%;
+      max-width: 9rem;
+      align-self: stretch;
+      position: relative;
+      min-height: 0;
+    }
+    .project-card .project-card-strip-inner {
+      position: absolute;
+      inset: 0;
+      display: grid;
+      gap: .35rem;
+      overflow: hidden;
+    }
+    .project-card .project-card-strip-inner::-webkit-scrollbar { display: none; }
+    .project-card .project-card-image {
+      width: 100%;
+      height: 100%;
+      min-height: 0;
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+      background: #f2f4f4;
+      border-radius: .5rem;
+    }
+    .project-card .project-card-strip-inner.single-image { display: block; }
+    .project-card .project-card-strip-inner.single-image .project-card-image { height: auto; }
+    .project-card .project-card-image[src="assets/highlights/highlight-06.jpg"] { object-position: center 20%; }
+    .project-card .project-card-content { flex: 1; min-width: 0; }
+    section[id] { scroll-margin-top: 6rem; }
+    a:focus-visible, button:focus-visible { outline: 3px solid #4c6456; outline-offset: 3px; }
+    @media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; } }
   </style>
 </head>
 
@@ -224,18 +249,19 @@
           href="#skills">Skills</a>
         <a class="nav-link text-white/90 hover:text-white transition-colors font-['Plus_Jakarta_Sans'] tracking-tight" style="text-shadow: 0 1px 3px rgba(0,0,0,0.5);"
           href="#contact">Contact</a>
-        <a href="sc_opex-tanhongphong.pdf" download="scopex.pdf"
-          class="bg-primary text-on-primary px-6 py-2 rounded-full font-medium hover:bg-primary-dim transition-all duration-300 scale-102 active:scale-98">
-          Download CV
-        </a>
+        <a href="Resume_EN.pdf" download class="bg-primary text-on-primary px-6 py-2 rounded-full font-medium">Download CV</a>
       </div>
-      <div class="md:hidden">
-        <span class="material-symbols-outlined text-white" id="nav-menu-icon" style="text-shadow: 0 1px 3px rgba(0,0,0,0.5);">menu</span>
-      </div>
+      <button id="mobile-menu-button" class="md:hidden text-white p-2" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="mobile-menu"><span class="material-symbols-outlined" id="nav-menu-icon">menu</span></button>
     </div>
+    <div id="mobile-menu" class="hidden md:hidden bg-white px-8 py-4 shadow-lg text-on-surface"><div class="flex flex-col gap-4"><a href="#about">About</a><a href="#education">Education</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a><a href="Resume_EN.pdf" download>Download CV</a></div></div>
   </nav>
 
   <script>
+    const menuButton = document.getElementById('mobile-menu-button'), mobileMenu = document.getElementById('mobile-menu');
+    function closeMenu() { mobileMenu.classList.add('hidden'); menuButton.setAttribute('aria-expanded', 'false'); }
+    menuButton.addEventListener('click', () => { const open = !mobileMenu.classList.toggle('hidden'); menuButton.setAttribute('aria-expanded', String(open)); });
+    mobileMenu.addEventListener('click', event => { if (event.target.closest('a')) closeMenu(); });
+    document.addEventListener('keydown', event => { if (event.key === 'Escape') closeMenu(); });
     document.addEventListener('scroll', () => {
       const nav = document.getElementById('navbar');
       const logo = document.getElementById('nav-logo');
@@ -294,13 +320,13 @@
     <div class="relative z-10 w-full max-w-7xl mx-auto px-6 md:px-8 mt-16 flex justify-start">
       <div class="space-y-10 w-fit max-w-3xl bg-black/40 backdrop-blur-md p-8 md:p-12 rounded-[2.5rem] shadow-2xl border border-white/20">
         <span
-          class="text-white/90 font-label text-xs font-semibold tracking-widest uppercase inline-block bg-white/10 px-5 py-2 rounded-full backdrop-blur-md border border-white/20 shadow-sm">Supply Chain Operational Excellence · Manufacturing Operations</span>
+          class="text-white/90 font-label text-xs font-semibold tracking-widest uppercase inline-block bg-white/10 px-5 py-2 rounded-full backdrop-blur-md border border-white/20 shadow-sm">Manufacturing Digitalization · Data · Automation · AI</span>
         <h1
-          class="text-3xl md:text-6xl font-extrabold font-headline leading-[1.1] tracking-tight text-white whitespace-nowrap" style="text-shadow: 0 2px 10px rgba(0,0,0,0.3);">
+          class="text-3xl md:text-6xl font-extrabold font-headline leading-[1.1] tracking-tight text-white" style="text-shadow: 0 2px 10px rgba(0,0,0,0.3);">
           TAN HONG <span class="text-[#cee9d6]"> PHONG</span>
         </h1>
         <p class="text-lg md:text-xl text-white/90 max-w-lg leading-relaxed font-medium" style="text-shadow: 0 1px 3px rgba(0,0,0,0.5);">
-          Logistics Technology student at UEH interested in improving supply chain and manufacturing operations through data analysis, process improvement, planning, optimization, and applied technology. I am particularly interested in operational excellence, production planning, resource coordination, and data-driven decision-making across manufacturing and supply chain activities.
+          Logistics Technology student at UEH (GPA 3.89/4.00) with hands-on experience in production planning, IoT, AI and data analytics. I build practical digital tools that make manufacturing operations more visible, responsive and efficient.
         </p>
         <div class="flex flex-wrap gap-4 pt-4">
           <a class="bg-primary text-on-primary px-8 py-4 rounded-full font-semibold transition-all hover:bg-primary-dim shadow-lg shadow-primary/20"
@@ -318,18 +344,15 @@
       <div class="asymmetric-grid gap-16">
         <div>
           <h2 class="text-3xl md:text-4xl font-bold font-headline leading-tight text-on-surface sticky top-32">
-            Bridging Supply Chain, Operations, and <span class="italic font-normal">Technology.</span>
+            Digitalizing Manufacturing with <span class="italic font-normal">Data and Technology.</span>
           </h2>
         </div>
         <div class="space-y-6 text-lg text-on-surface-variant leading-relaxed">
           <p>
-            As a Logistics Technology student at the University of Economics Ho Chi Minh City, I am building my career
-            direction around Supply Chain Operational Excellence and manufacturing operations. I am particularly
-            interested in how organizations can improve operational performance through better processes, planning, data visibility,
-            resource coordination, and structured decision-making.
+            I am preparing for a manufacturing digitalization role where accurate production data, clear reporting and simple automation support engineers on the shop floor. I am particularly interested in improving SQDC through better processes, data visibility and disciplined problem solving.
           </p>
           <p>
-            My academic and project experience has allowed me to work with production planning, capacity analysis, optimization models, data analysis, AI applications, and applied technology in operational contexts. I aim to use these capabilities to identify operational constraints, support data-driven decisions, and contribute to continuous improvement across supply chain and manufacturing operations.
+            My projects combine MPS/MRP, capacity and bottleneck analysis with Python, IoT, computer vision and AI-enabled prototyping. I aim to help engineers collect and interpret production data, develop useful dashboards or small applications, and turn operational findings into practical improvement actions.
           </p>
         </div>
       </div>
@@ -400,7 +423,7 @@
             <div>
               <h3 class="text-xl font-bold font-headline text-on-surface">University of Economics Ho Chi Minh City</h3>
               <p class="text-primary font-medium">Bachelor of Engineering in Logistics Technology</p>
-              <p class="text-on-surface-variant text-sm mt-2">GPA: 3.89/4.00 · Average: 8.99/10 | Focus: Logistics Operations, Systems Analysis, and Supply Chain Technology</p>
+              <p class="text-on-surface-variant text-sm mt-2">GPA: 3.89/4.00 · Average: 8.99/10 | Focus: Supply Chain Technology, Systems Analysis, and Logistics Operations</p>
             </div>
             <span class="text-on-surface-variant font-medium whitespace-nowrap">2024 – Present</span>
           </div>
@@ -409,8 +432,7 @@
             <div>
               <h3 class="text-xl font-bold font-headline text-on-surface">National United University, Taiwan</h3>
               <p class="text-primary font-medium">Engineering Exchange Program</p>
-              <p class="text-on-surface-variant text-sm mt-2">Expanded academic exposure in engineering, operational
-                thinking, and international learning environments</p>
+              <p class="text-on-surface-variant text-sm mt-2">Studied artificial intelligence and engineering in an international academic environment.</p>
             </div>
             <span class="text-on-surface-variant font-medium whitespace-nowrap">02/2025 – 06/2025</span>
           </div>
@@ -433,139 +455,21 @@
         <div class="space-y-4">
           <span class="text-primary font-label text-xs font-semibold tracking-widest uppercase">Research &amp;
             Projects</span>
-          <h2 class="text-4xl font-bold font-headline">Projects &amp; Applied Analysis</h2>
+          <h2 class="text-4xl font-bold font-headline">Engineering Projects for Manufacturing Digitalization</h2>
         </div>
-        <p class="text-on-surface-variant max-w-xs text-right hidden md:block">A selection of projects that reflect my
-          interest in operations, planning, AI, and supply chain technology.</p>
+        <p class="text-on-surface-variant max-w-xs text-right hidden md:block">Resume-backed engineering projects focused on production data, automation and process improvement.</p>
       </div>
-      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-        <!-- Project 1 -->
-        <div data-project="bird-nest" role="button" tabindex="0" aria-expanded="false"
-          class="project-card group bg-surface-container-lowest rounded-3xl p-8 shadow-sm hover:shadow-xl transition-all duration-500 flex flex-col">
-          <div class="mb-6 flex justify-between items-start">
-            <span class="material-symbols-outlined text-primary text-3xl" data-icon="warehouse">warehouse</span>
-            <div class="flex gap-2">
-              <span class="px-2 py-1 bg-surface-container text-xs rounded text-on-surface-variant">Robotics</span>
-              <span class="px-2 py-1 bg-surface-container text-xs rounded text-on-surface-variant">AI Inspection</span>
-            </div>
-          </div>
-          <h3 class="text-xl font-bold font-headline mb-4 group-hover:text-primary transition-colors">Autonomous
-            Monitoring Robot &amp; AI-Based Inspection System</h3>
-          <p class="text-on-surface-variant text-sm mb-6 flex-grow leading-relaxed">Research Project · Seoul Smart
-            City Prize 2025 Submission &amp; UEH Young Researcher Award 2025.</p>
-          <div class="mb-6">
-            <p class="text-xs font-semibold text-primary uppercase tracking-wider mb-3">Skills</p>
-            <div class="flex flex-wrap gap-2">
-              <span class="px-3 py-1 bg-primary-container text-on-primary-container rounded-full text-xs font-medium">Robotics</span>
-              <span class="px-3 py-1 bg-primary-container text-on-primary-container rounded-full text-xs font-medium">Autonomous Navigation</span>
-              <span class="px-3 py-1 bg-primary-container text-on-primary-container rounded-full text-xs font-medium">Path Planning</span>
-              <span class="px-3 py-1 bg-primary-container text-on-primary-container rounded-full text-xs font-medium">AI Applications</span>
-            </div>
-          </div>
-          <div class="pt-6 border-t border-outline-variant/10">
-            <div class="flex items-center gap-2 text-xs font-semibold text-primary uppercase tracking-wider mb-2">
-              <span class="material-symbols-outlined text-sm" data-icon="task_alt">task_alt</span> Result
-            </div>
-            <p class="text-on-surface text-sm font-medium">Developed an integrated robotic monitoring system for
-              autonomous movement, AI-supported inspection, and automatic charging.</p>
-          </div>
-        </div>
-        <!-- Project 2 -->
-        <div data-project="picking-robot" role="button" tabindex="0" aria-expanded="false"
-          class="project-card group bg-surface-container-lowest rounded-3xl p-8 shadow-sm hover:shadow-xl transition-all duration-500 flex flex-col">
-          <div class="mb-6 flex justify-between items-start">
-            <span class="material-symbols-outlined text-primary text-3xl" data-icon="query_stats">query_stats</span>
-            <div class="flex gap-2">
-              <span class="px-2 py-1 bg-surface-container text-xs rounded text-on-surface-variant">Automation</span>
-              <span class="px-2 py-1 bg-surface-container text-xs rounded text-on-surface-variant">Computer Vision</span>
-            </div>
-          </div>
-          <h3 class="text-xl font-bold font-headline mb-4 group-hover:text-primary transition-colors">Autonomous
-            Picking Robot — Robot Challenge 2025</h3>
-          <p class="text-on-surface-variant text-sm mb-6 flex-grow leading-relaxed">Competition Project · Robot
-            Challenge 2025.</p>
-          <div class="mb-6">
-            <p class="text-xs font-semibold text-primary uppercase tracking-wider mb-3">Skills</p>
-            <div class="flex flex-wrap gap-2">
-              <span class="px-3 py-1 bg-primary-container text-on-primary-container rounded-full text-xs font-medium">Robotics</span>
-              <span class="px-3 py-1 bg-primary-container text-on-primary-container rounded-full text-xs font-medium">Automation</span>
-              <span class="px-3 py-1 bg-primary-container text-on-primary-container rounded-full text-xs font-medium">Computer Vision</span>
-              <span class="px-3 py-1 bg-primary-container text-on-primary-container rounded-full text-xs font-medium">System Testing</span>
-            </div>
-          </div>
-          <div class="pt-6 border-t border-outline-variant/10">
-            <div class="flex items-center gap-2 text-xs font-semibold text-primary uppercase tracking-wider mb-2">
-              <span class="material-symbols-outlined text-sm" data-icon="task_alt">task_alt</span> Result
-            </div>
-            <p class="text-on-surface text-sm font-medium">Built and tested a working autonomous picking robot
-              prototype for the competition.</p>
-          </div>
-        </div>
-        <!-- Project 3 -->
-        <div data-project="food-supply-chain" role="button" tabindex="0" aria-expanded="false"
-          class="project-card group bg-surface-container-lowest rounded-3xl p-8 shadow-sm hover:shadow-xl transition-all duration-500 flex flex-col">
-          <div class="mb-6 flex justify-between items-start">
-            <span class="material-symbols-outlined text-primary text-3xl" data-icon="dashboard">dashboard</span>
-            <div class="flex gap-2">
-              <span class="px-2 py-1 bg-surface-container text-xs rounded text-on-surface-variant">AIoT</span>
-              <span class="px-2 py-1 bg-surface-container text-xs rounded text-on-surface-variant">Cold Chain</span>
-              <span class="px-2 py-1 bg-surface-container text-xs rounded text-on-surface-variant">IoT</span>
-            </div>
-          </div>
-          <h3 class="text-xl font-bold font-headline mb-4 group-hover:text-primary transition-colors">AIoT-Based
-            Operational Monitoring &amp; Product Verification</h3>
-          <p class="text-on-surface-variant text-sm mb-6 flex-grow leading-relaxed">Team Research Project · Award B —
-            CTD Scholars 2025.</p>
-          <div class="mb-6">
-            <p class="text-xs font-semibold text-primary uppercase tracking-wider mb-3">Skills</p>
-            <div class="flex flex-wrap gap-2">
-              <span class="px-3 py-1 bg-primary-container text-on-primary-container rounded-full text-xs font-medium">Operational Monitoring</span>
-              <span class="px-3 py-1 bg-primary-container text-on-primary-container rounded-full text-xs font-medium">IoT</span>
-              <span class="px-3 py-1 bg-primary-container text-on-primary-container rounded-full text-xs font-medium">Computer Vision</span>
-              <span class="px-3 py-1 bg-primary-container text-on-primary-container rounded-full text-xs font-medium">System Integration</span>
-            </div>
-          </div>
-          <div class="pt-6 border-t border-outline-variant/10">
-            <div class="flex items-center gap-2 text-xs font-semibold text-primary uppercase tracking-wider mb-2">
-              <span class="material-symbols-outlined text-sm" data-icon="task_alt">task_alt</span> Result
-            </div>
-            <p class="text-on-surface text-sm font-medium">Developed an AIoT MVP that connected sensors, edge AI,
-              data processing, and monitoring interfaces.</p>
-          </div>
-        </div>
-        <!-- Project 4 -->
-        <div data-project="scmission-sota" role="button" tabindex="0" aria-expanded="false"
-          class="project-card group bg-surface-container-lowest rounded-3xl p-8 shadow-sm hover:shadow-xl transition-all duration-500 flex flex-col">
-          <div class="mb-6 flex justify-between items-start">
-            <span class="material-symbols-outlined text-primary text-3xl" data-icon="monitoring">monitoring</span>
-            <div class="flex gap-2">
-              <span class="px-2 py-1 bg-surface-container text-xs rounded text-on-surface-variant">Production Planning</span>
-              <span class="px-2 py-1 bg-surface-container text-xs rounded text-on-surface-variant">Optimization</span>
-            </div>
-          </div>
-          <h3 class="text-xl font-bold font-headline mb-4 group-hover:text-primary transition-colors">Production Planning
-            &amp; Operations Optimization — SCMission 2026</h3>
-          <p class="text-on-surface-variant text-sm mb-6 flex-grow leading-relaxed">Team Project · Top 20 — SCMission
-            2026. Developed an end-to-end operational plan for a Vietnamese toy manufacturer.</p>
-          <div class="mb-6">
-            <p class="text-xs font-semibold text-primary uppercase tracking-wider mb-3">Skills</p>
-            <div class="flex flex-wrap gap-2">
-              <span class="px-3 py-1 bg-primary-container text-on-primary-container rounded-full text-xs font-medium">Production Planning</span>
-              <span class="px-3 py-1 bg-primary-container text-on-primary-container rounded-full text-xs font-medium">Capacity Analysis</span>
-              <span class="px-3 py-1 bg-primary-container text-on-primary-container rounded-full text-xs font-medium">MPS &amp; MRP</span>
-              <span class="px-3 py-1 bg-primary-container text-on-primary-container rounded-full text-xs font-medium">Scenario Analysis</span>
-            </div>
-          </div>
-          <div class="pt-6 border-t border-outline-variant/10">
-            <div class="flex items-center gap-2 text-xs font-semibold text-primary uppercase tracking-wider mb-2">
-              <span class="material-symbols-outlined text-sm" data-icon="task_alt">task_alt</span> Result
-            </div>
-            <p class="text-on-surface text-sm font-medium">Developed a coordinated recovery plan across production,
-              inventory, logistics, and service decisions.</p>
-          </div>
-        </div>
+      <h3 class="text-2xl font-bold font-headline mb-6">Core Engineering Projects</h3>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-12">
+<button type="button" data-project="food-supply-chain" aria-haspopup="dialog" class="project-card text-left bg-surface-container-lowest rounded-3xl p-5 sm:p-6 shadow-sm hover:shadow-lg transition-shadow flex flex-row items-stretch gap-4"><img src="assets/projects/AIoT/aiot-research-03.jpg" alt="AIoT Operational Monitoring &amp; Product Verification" loading="lazy" class="project-card-image"><div class="project-card-content flex flex-col items-start gap-4"><span class="text-primary text-xs font-semibold uppercase tracking-wider">AIoT - Operational Monitoring</span><h4 class="text-xl font-bold font-headline">AIoT Operational Monitoring &amp; Product Verification</h4><p class="text-sm font-semibold text-primary">CTD Scholars 2025 - Team Leader - Award B</p><p class="text-on-surface-variant text-sm leading-relaxed flex-grow">Built an IoT, dashboard and computer-vision workflow for operational monitoring.</p><p class="text-sm font-medium">98.27% uptime - 94.89% accuracy - 0.9789 ROC-AUC</p><span class="mt-auto pt-4 font-semibold text-primary">View Case Study &rarr;</span></div></button>
+<button type="button" data-project="picking-robot" aria-haspopup="dialog" class="project-card text-left bg-surface-container-lowest rounded-3xl p-5 sm:p-6 shadow-sm hover:shadow-lg transition-shadow flex flex-row items-stretch gap-4"><img src="assets/projects/robot_chalange/picking-robot-03.jpg" alt="Autonomous Warehouse Picking Robot" loading="lazy" class="project-card-image"><div class="project-card-content flex flex-col items-start gap-4"><span class="text-primary text-xs font-semibold uppercase tracking-wider">Robotics - Automation</span><h4 class="text-xl font-bold font-headline">Autonomous Warehouse Picking Robot</h4><p class="text-sm font-semibold text-primary">Robot Challenge 2025 - Second Prize</p><p class="text-on-surface-variant text-sm leading-relaxed flex-grow">Developed control software and a vision-to-action workflow in seven days.</p><p class="text-sm font-medium">100% picking success - 9 shelf positions</p><span class="mt-auto pt-4 font-semibold text-primary">View Case Study &rarr;</span></div></button>
+<button type="button" data-project="scmission-sota" aria-haspopup="dialog" class="project-card text-left bg-surface-container-lowest rounded-3xl p-5 sm:p-6 shadow-sm hover:shadow-lg transition-shadow flex flex-row items-stretch gap-4"><img src="assets/projects/scmission/scmission-certificate.png" alt="Manufacturing Planning &amp; Bottleneck Analysis" loading="lazy" class="project-card-image"><div class="project-card-content flex flex-col items-start gap-4"><span class="text-primary text-xs font-semibold uppercase tracking-wider">Manufacturing Planning</span><h4 class="text-xl font-bold font-headline">Manufacturing Planning &amp; Bottleneck Analysis</h4><p class="text-sm font-semibold text-primary">SCMission 2026 - Team Leader - Top 20</p><p class="text-on-surface-variant text-sm leading-relaxed flex-grow">Built MPS/MRP and a recovery scenario for a constrained manufacturing case.</p><p class="text-sm font-medium">44,965 units / 51% bottleneck - 15,000 units/week recovery</p><span class="mt-auto pt-4 font-semibold text-primary">View Case Study &rarr;</span></div></button>
       </div>
-      <article id="project-detail" class="hidden fixed inset-0 z-[100] overflow-y-auto bg-slate-900/50 p-4 md:p-10" aria-live="polite" role="dialog" aria-modal="true" aria-labelledby="project-detail-title">
+      <h3 class="text-2xl font-bold font-headline mb-6">Other Engineering Experience</h3>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-12">
+<button type="button" data-project="bird-nest" aria-haspopup="dialog" class="project-card text-left bg-surface-container-lowest rounded-3xl p-5 sm:p-6 shadow-sm hover:shadow-lg transition-shadow flex flex-row items-stretch gap-4"><img src="assets/projects/robot_bird_nest/bird-nest-dashboard-01.png" alt="Autonomous Monitoring Robot &amp; AI-Based Inspection System" loading="lazy" class="project-card-image"><div class="project-card-content flex flex-col items-start gap-4"><span class="text-primary text-xs font-semibold uppercase tracking-wider">Robotics - Inspection</span><h4 class="text-xl font-bold font-headline">Autonomous Monitoring Robot &amp; AI-Based Inspection System</h4><p class="text-sm font-semibold text-primary">OpenLAB 3I - Research Contributor</p><p class="text-on-surface-variant text-sm leading-relaxed flex-grow">Contributed to 3D vision, mobile-robot research and system testing.</p><p class="text-sm font-medium">100 point-cloud files - experimental model evaluation</p><span class="mt-auto pt-4 font-semibold text-primary">View Case Study &rarr;</span></div></button>
+      </div>
+      <article id="project-detail" class="hidden fixed inset-0 z-[100] overflow-y-auto bg-slate-900/50 p-4 md:p-10" aria-live="polite" role="dialog" aria-modal="true" aria-labelledby="project-detail-title" tabindex="-1">
         <button id="project-detail-close" type="button" class="absolute top-5 right-5 z-10 w-11 h-11 rounded-full bg-white text-on-surface shadow-md hover:bg-primary-container transition-colors flex items-center justify-center" aria-label="Close project details">
           <span class="material-symbols-outlined" data-icon="close">close</span>
         </button>
@@ -574,16 +478,20 @@
           <div class="space-y-6">
             <div><div id="project-detail-tags" class="flex flex-wrap gap-2 mb-4"></div><h3 id="project-detail-title" class="text-3xl font-bold font-headline text-on-surface"></h3></div>
             <div id="project-detail-description" class="space-y-4 text-on-surface-variant leading-relaxed"></div>
-            <div><p class="text-xs font-semibold text-primary uppercase tracking-wider mb-3">Skills</p><div id="project-detail-skills" class="flex flex-wrap gap-2"></div></div>
-            <div class="pt-6 border-t border-outline-variant/20"><p class="text-xs font-semibold text-primary uppercase tracking-wider mb-2">Result</p><p id="project-detail-result" class="text-on-surface font-medium"></p></div>
+            <div><p class="text-xs font-semibold text-primary uppercase tracking-wider mb-3">Tools</p><div id="project-detail-skills" class="flex flex-wrap gap-2"></div></div>
+            <div class="pt-6 border-t border-outline-variant/20"><p class="text-xs font-semibold text-primary uppercase tracking-wider mb-2">Results</p><p id="project-detail-result" class="text-on-surface font-medium"></p></div>
             <p id="project-detail-acknowledgment" class="text-sm italic text-on-surface-variant"></p>
           </div>
           <div class="space-y-4 min-w-0">
+            <div id="project-progress" class="hidden aspect-[4/3] rounded-2xl bg-primary-container text-on-primary-container p-8 flex-col items-center justify-center text-center">
+              <span class="text-sm font-semibold uppercase tracking-widest mb-4">Project Portfolio</span>
+              <p class="text-4xl md:text-6xl font-extrabold font-headline leading-tight">Engineering<br>Evidence</p>
+            </div>
             <div id="project-gallery" class="relative z-0 aspect-[4/3] rounded-2xl overflow-hidden bg-surface-container-highest"></div>
             <div id="project-gallery-thumbs" class="flex gap-3 overflow-x-auto py-1"></div>
-            <p class="text-xs text-on-surface-variant">Project images, videos, and certificates.</p>
+            <p id="project-gallery-caption" class="text-xs text-on-surface-variant">Select a thumbnail to view project slides, images, videos, or certificates.</p>
             <div id="project-detail-resources" class="pt-4 border-t border-outline-variant/20">
-              <p class="text-xs font-semibold text-primary uppercase tracking-wider mb-3">Project Resources</p>
+              <p class="text-xs font-semibold text-primary uppercase tracking-wider mb-3">Evidence &amp; Resources</p>
               <div id="project-detail-links" class="flex flex-wrap gap-3"></div>
             </div>
           </div>
@@ -601,10 +509,12 @@
           <div>
             <span class="text-on-surface-variant font-bold text-sm">2024 – 2025</span>
             <h3 class="text-xl font-bold mt-1">Standing Member — OpenLAB</h3>
-            <p class="text-on-surface-variant mt-2 font-medium">OpenLab - 3I – UEH</p>
-            <p class="text-on-surface-variant mt-2 text-sm leading-relaxed">Participated in research and real-world
-              operation of mobile robot systems, gaining hands-on exposure to monitoring processes, operational
-              problem-solving, and applied technology.</p>
+            <p class="text-on-surface-variant mt-2 font-medium">OpenLAB - 3I, UEH</p>
+            <ul class="text-on-surface-variant mt-3 text-sm leading-relaxed list-disc pl-5 space-y-2">
+              <li>Participated in research, testing, and hands-on operation of mobile robotic systems.</li>
+              <li>Participated in research for the Last-Mile Delivery Optimizer (LMDO), focusing on logistics modeling and algorithm evaluation.</li>
+              <li>Contributed to research projects that earned two Award B honors for OpenLAB: the UEH Young Researcher Award (2024-2025) and CTD Scholars 2025.</li>
+            </ul>
           </div>
         </div>
         <div
@@ -614,9 +524,7 @@
             <span class="text-on-surface-variant font-bold text-sm">02/2025 – 06/2025</span>
             <h3 class="text-xl font-bold mt-1">Engineering Exchange Program Participant</h3>
             <p class="text-on-surface-variant mt-2 font-medium">National United University, Miaoli, Taiwan</p>
-            <p class="text-on-surface-variant mt-2 text-sm leading-relaxed">Joined an international academic exchange
-              environment that strengthened my adaptability, interdisciplinary learning, and global perspective on
-              operations and technology.</p>
+            <p class="text-on-surface-variant mt-2 text-sm leading-relaxed">Studied artificial intelligence during an international academic exchange, strengthening my interdisciplinary learning and global perspective on technology.</p>
           </div>
         </div>
         <div
@@ -635,68 +543,22 @@
             class="absolute left-0 top-1 w-6 h-6 bg-primary rounded-full border-4 border-background flex items-center justify-center">
           </div>
           <div>
-            <span class="text-primary font-bold text-sm">12/2025 – Now</span>
+            <span class="text-primary font-bold text-sm">2025 – Present</span>
             <h3 class="text-xl font-bold mt-1">Academic Affairs Member — CTD, UEH</h3>
             <p class="text-on-surface-variant mt-2 font-medium">Academic Support</p>
-            <p class="text-on-surface-variant mt-2 text-sm leading-relaxed">Supported academic activities and student
-              engagement at CTD, UEH.</p>
+            <p class="text-on-surface-variant mt-2 text-sm leading-relaxed">Support academic activities and student engagement within CTD, UEH.</p>
           </div>
         </div>
       </div>
     </section>
     <!-- Skills Section -->
     <section class="relative overflow-hidden py-24 bg-surface rounded-[3rem]" id="skills">
-      <h2 class="sr-only">Skills</h2>
-      <div aria-hidden="true" class="absolute inset-x-0 -top-4 text-center font-headline text-[3rem] md:text-[6rem] font-black tracking-[0.08em] text-primary/25 select-none leading-none">SKILLS</div>
+      <h2 class="sr-only">Skills</h2><div aria-hidden="true" class="absolute inset-x-0 -top-4 text-center font-headline text-[3rem] md:text-[6rem] font-black tracking-[0.08em] text-primary/25 select-none leading-none">SKILLS</div>
       <div class="relative z-10 grid grid-cols-1 md:grid-cols-2 gap-8">
-        <div class="space-y-6">
-          <div class="flex items-center gap-3">
-            <span class="material-symbols-outlined text-primary" data-icon="factory">factory</span>
-            <h3 class="text-lg font-bold font-headline">Operations &amp; Planning</h3>
-          </div>
-          <div class="flex flex-wrap gap-2">
-            <span class="px-4 py-2 bg-primary-container text-on-primary-container rounded-full text-sm font-medium">Production Planning</span>
-            <span class="px-4 py-2 bg-primary-container text-on-primary-container rounded-full text-sm font-medium">Production Scheduling</span>
-            <span class="px-4 py-2 bg-primary-container text-on-primary-container rounded-full text-sm font-medium">Material Planning</span>
-            <span class="px-4 py-2 bg-primary-container text-on-primary-container rounded-full text-sm font-medium">Process Analysis</span>
-            <span class="px-4 py-2 bg-primary-container text-on-primary-container rounded-full text-sm font-medium">Supply Chain Operations</span>
-          </div>
-        </div>
-        <div class="space-y-6">
-          <div class="flex items-center gap-3">
-            <span class="material-symbols-outlined text-primary" data-icon="analytics">analytics</span>
-            <h3 class="text-lg font-bold font-headline">Data &amp; Analytics</h3>
-          </div>
-          <div class="flex flex-wrap gap-2">
-            <span class="px-4 py-2 bg-surface-container-highest rounded-full text-sm font-medium">Microsoft Excel</span>
-            <span class="px-4 py-2 bg-surface-container-highest rounded-full text-sm font-medium">Power BI</span>
-            <span class="px-4 py-2 bg-surface-container-highest rounded-full text-sm font-medium">Data Analysis &amp; Visualization</span>
-          </div>
-        </div>
-        <div class="space-y-6">
-          <div class="flex items-center gap-3">
-            <span class="material-symbols-outlined text-primary" data-icon="code">code</span>
-            <h3 class="text-lg font-bold font-headline">Optimization &amp; Programming</h3>
-          </div>
-          <div class="flex flex-wrap gap-2">
-            <span class="px-4 py-2 bg-primary-container text-on-primary-container rounded-full text-sm font-medium">Python</span>
-            <span class="px-4 py-2 bg-primary-container text-on-primary-container rounded-full text-sm font-medium">Software Development</span>
-            <span class="px-4 py-2 bg-primary-container text-on-primary-container rounded-full text-sm font-medium">IBM CPLEX</span>
-            <span class="px-4 py-2 bg-primary-container text-on-primary-container rounded-full text-sm font-medium">MATLAB</span>
-          </div>
-        </div>
-        <div class="space-y-6">
-          <div class="flex items-center gap-3">
-            <span class="material-symbols-outlined text-primary" data-icon="psychology">psychology</span>
-            <h3 class="text-lg font-bold font-headline">AI &amp; Applied Technology</h3>
-          </div>
-          <div class="flex flex-wrap gap-2">
-            <span class="px-4 py-2 bg-surface-container-highest rounded-full text-sm font-medium">Machine Learning</span>
-            <span class="px-4 py-2 bg-surface-container-highest rounded-full text-sm font-medium">Computer Vision</span>
-            <span class="px-4 py-2 bg-surface-container-highest rounded-full text-sm font-medium">AI Applications</span>
-            <span class="px-4 py-2 bg-surface-container-highest rounded-full text-sm font-medium">IoT Systems</span>
-          </div>
-        </div>
+        <div class="space-y-6"><div class="flex items-center gap-3"><span class="material-symbols-outlined text-primary" data-icon="factory">factory</span><h3 class="text-lg font-bold font-headline">Manufacturing &amp; Process Improvement</h3></div><div class="flex flex-wrap gap-2"><span class="px-4 py-2 bg-primary-container text-on-primary-container rounded-full text-sm font-medium">Capacity &amp; Bottleneck Analysis</span><span class="px-4 py-2 bg-primary-container text-on-primary-container rounded-full text-sm font-medium">Process Mapping</span><span class="px-4 py-2 bg-primary-container text-on-primary-container rounded-full text-sm font-medium">DMAIC &amp; 8D</span><span class="px-4 py-2 bg-primary-container text-on-primary-container rounded-full text-sm font-medium">MPS &amp; MRP</span></div></div>
+        <div class="space-y-6"><div class="flex items-center gap-3"><span class="material-symbols-outlined text-primary" data-icon="analytics">analytics</span><h3 class="text-lg font-bold font-headline">Data Analytics &amp; Reporting</h3></div><div class="flex flex-wrap gap-2"><span class="px-4 py-2 bg-surface-container-highest rounded-full text-sm font-medium">Python</span><span class="px-4 py-2 bg-surface-container-highest rounded-full text-sm font-medium">SQL</span><span class="px-4 py-2 bg-surface-container-highest rounded-full text-sm font-medium">Advanced Excel</span><span class="px-4 py-2 bg-surface-container-highest rounded-full text-sm font-medium">Power BI</span><span class="px-4 py-2 bg-surface-container-highest rounded-full text-sm font-medium">Report Preparation</span></div></div>
+        <div class="space-y-6"><div class="flex items-center gap-3"><span class="material-symbols-outlined text-primary" data-icon="code">code</span><h3 class="text-lg font-bold font-headline">Digitalization, Robotics &amp; Prototyping</h3></div><div class="flex flex-wrap gap-2"><span class="px-4 py-2 bg-primary-container text-on-primary-container rounded-full text-sm font-medium">Flask &amp; React</span><span class="px-4 py-2 bg-primary-container text-on-primary-container rounded-full text-sm font-medium">REST APIs</span><span class="px-4 py-2 bg-primary-container text-on-primary-container rounded-full text-sm font-medium">ESP32 / ESP8266</span><span class="px-4 py-2 bg-primary-container text-on-primary-container rounded-full text-sm font-medium">Sensor Data Acquisition</span><span class="px-4 py-2 bg-primary-container text-on-primary-container rounded-full text-sm font-medium">Robotics Software</span><span class="px-4 py-2 bg-primary-container text-on-primary-container rounded-full text-sm font-medium">Robot Control &amp; PID</span><span class="px-4 py-2 bg-primary-container text-on-primary-container rounded-full text-sm font-medium">System Integration &amp; Testing</span></div></div>
+        <div class="space-y-6"><div class="flex items-center gap-3"><span class="material-symbols-outlined text-primary" data-icon="psychology">psychology</span><h3 class="text-lg font-bold font-headline">AI Technology</h3></div><div class="flex flex-wrap gap-2"><span class="px-4 py-2 bg-surface-container-highest rounded-full text-sm font-medium">Computer Vision</span><span class="px-4 py-2 bg-surface-container-highest rounded-full text-sm font-medium">Deep Learning</span><span class="px-4 py-2 bg-surface-container-highest rounded-full text-sm font-medium">GenAI</span><span class="px-4 py-2 bg-surface-container-highest rounded-full text-sm font-medium">AI-Assisted Development</span><span class="px-4 py-2 bg-surface-container-highest rounded-full text-sm font-medium">IoT System Integration</span></div></div>
       </div>
     </section>
     <!-- Awards & Career Direction -->
@@ -728,7 +590,7 @@
           <div class="flex gap-4 items-center">
             <span class="material-symbols-outlined text-primary" data-icon="workspace_premium">workspace_premium</span>
             <div>
-              <p class="font-bold">Top 20 — SCmission 2026: The Vanguard</p>
+              <p class="font-bold">Top 20 — SCMission 2026: The Vanguard</p>
               <p class="text-sm text-on-surface-variant">Business Case Competition in Logistics &amp; Supply Chain Management · Team SOTA</p>
             </div>
           </div>
@@ -755,17 +617,14 @@
         class="bg-primary p-12 rounded-[2.5rem] text-on-primary relative overflow-hidden flex flex-col justify-center">
         <div class="absolute top-0 right-0 w-32 h-32 bg-white/5 rounded-full -mr-16 -mt-16"></div>
         <h2 class="text-2xl font-bold font-headline mb-6">Career Direction</h2>
-        <p class="text-on-primary/80 mb-8 leading-relaxed">I am looking for internship or entry-level opportunities in
-          Production Planning and Manufacturing Operations. I am interested in working in a factory environment, where
-          I can apply my skills in data analysis, optimization, planning, and technology to support production
-          activities and improve operational performance.</p>
+        <p class="text-on-primary/80 mb-8 leading-relaxed">I am seeking a Manufacturing Digitalization internship where I can support daily production-data collection, report preparation, document control and SQDC improvement. I am ready to use Power BI, Python, SQL, GenAI and rapid prototyping to build simple dashboards, automation and AI-assisted tools that help engineers make better decisions.</p>
         <div class="flex flex-wrap gap-3">
           <span
-            class="border border-on-primary/30 px-4 py-2 rounded-full text-xs font-semibold uppercase tracking-wider">Production Planning</span>
+            class="border border-on-primary/30 px-4 py-2 rounded-full text-xs font-semibold uppercase tracking-wider">Production Data &amp; Reporting</span>
           <span
-            class="border border-on-primary/30 px-4 py-2 rounded-full text-xs font-semibold uppercase tracking-wider">Manufacturing Operations</span>
+            class="border border-on-primary/30 px-4 py-2 rounded-full text-xs font-semibold uppercase tracking-wider">Dashboards &amp; Automation</span>
           <span
-            class="border border-on-primary/30 px-4 py-2 rounded-full text-xs font-semibold uppercase tracking-wider">Process Improvement</span>
+            class="border border-on-primary/30 px-4 py-2 rounded-full text-xs font-semibold uppercase tracking-wider">SQDC Improvement</span>
         </div>
       </div>
     </section>
@@ -775,25 +634,20 @@
         <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
           <div class="md:col-span-1 border-b md:border-b-0 md:border-r border-outline-variant/10 pb-8 md:pb-0 md:pr-8">
             <h3 class="text-xs font-bold uppercase tracking-widest text-primary mb-4">Career Interest</h3>
-            <p class="text-on-surface font-semibold">Production Planning / Manufacturing Operations</p>
-            <p class="text-sm text-on-surface-variant mt-1">Factory Operations &amp; Process Improvement</p>
+            <p class="text-on-surface font-semibold">Manufacturing Digitalization</p>
+            <p class="text-sm text-on-surface-variant mt-1">Production Data, Automation &amp; SQDC</p>
           </div>
           <div class="md:col-span-1 border-b md:border-b-0 md:border-r border-outline-variant/10 pb-8 md:pb-0 md:pr-8">
             <h3 class="text-xs font-bold uppercase tracking-widest text-primary mb-4">Languages</h3>
             <p class="text-on-surface font-semibold">Vietnamese (Native)</p>
-            <p class="text-on-surface font-semibold">English — Intermediate</p>
+            <p class="text-on-surface font-semibold">English - Written and verbal communication</p>
           </div>
           <div class="md:col-span-1 border-b md:border-b-0 md:border-r border-outline-variant/10 pb-8 md:pb-0 md:pr-8">
             <h3 class="text-xs font-bold uppercase tracking-widest text-primary mb-4">Focus Area</h3>
-            <p class="text-on-surface font-semibold">Operations &amp; Production Planning</p>
-            <p class="text-on-surface font-semibold">Data, Optimization &amp; AI for Operations</p>
+            <p class="text-on-surface font-semibold">Digitalization &amp; AI Technology</p>
+            <p class="text-on-surface font-semibold">Data Analytics</p>
           </div>
-          <div class="md:col-span-1 flex items-center justify-center">
-            <a href="sc_opex-tanhongphong.pdf" download="scopex.pdf"
-              class="w-full bg-on-surface text-surface px-6 py-4 rounded-xl font-bold hover:bg-on-surface-variant transition-colors flex items-center justify-center gap-2">
-              <span class="material-symbols-outlined" data-icon="download">download</span> Full Resume
-            </a>
-          </div>
+          <div class="md:col-span-1 flex items-center"><a href="Resume_EN.pdf" download class="bg-on-surface text-surface px-6 py-4 rounded-xl font-bold">Download English Resume</a></div>
         </div>
       </div>
     </section>
@@ -801,9 +655,7 @@
     <section class="pt-20 pb-8 text-center" id="contact">
       <div class="max-w-3xl mx-auto space-y-12">
         <h2 class="text-5xl font-extrabold font-headline tracking-tight">Let's Connect</h2>
-        <p class="text-xl text-on-surface-variant">I am interested in internship and entry-level opportunities in
-          <strong>Supply Chain Operational Excellence, Manufacturing Operations, and Production Planning</strong>. I hope to apply my
-          strengths in <strong>data analysis, optimization, planning, and applied technology</strong> to identify operational problems, support process improvement, and improve supply chain and manufacturing performance.<br /><br />Feel free to reach out if you would like to discuss a potential opportunity.</p>
+        <p class="text-xl text-on-surface-variant">I am seeking a <strong>Manufacturing Digitalization Internship</strong> where I can support engineers with production data, reports, dashboards, automation, document control and SQDC improvement. I bring <strong>Power BI, Python, SQL, GenAI, IoT and process-improvement</strong> foundations alongside a detail-oriented, hands-on approach.<br /><br />Feel free to reach out if you would like to discuss a potential opportunity.</p>
         <div class="flex flex-col justify-center items-center gap-8 py-8 w-full">
           
           <!-- Row 1: Email and Phone -->
@@ -818,71 +670,13 @@
             </a>
           </div>
 
-          <!-- Row 2: Facebook and Instagram -->
-          <div class="flex flex-col sm:flex-row justify-center items-center gap-6 sm:gap-14 w-full">
-            <a class="group flex items-center gap-3 text-lg font-bold hover:text-[#1877F2] transition-colors" href="https://www.facebook.com/hongphong.tan.79" target="_blank" rel="noopener noreferrer">
-              <svg class="w-6 h-6 fill-primary group-hover:fill-current transition-colors" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.469h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.469h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
-              </svg> Hồng Phong
-            </a>
-            <a class="group flex items-center gap-3 text-lg font-bold hover:text-[#E4405F] transition-colors" href="https://www.instagram.com/poh._.102/" target="_blank" rel="noopener noreferrer">
-              <svg class="w-6 h-6 fill-primary group-hover:fill-current transition-colors" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/>
-              </svg> poh._.102
-            </a>
-          </div>
-
-          <!-- Row 3: Location -->
+          <a href="https://www.linkedin.com/in/tanhongphong30/" target="_blank" rel="noopener noreferrer" class="font-bold text-primary underline">LinkedIn</a>
+          <!-- Location -->
           <div class="flex items-center gap-2 text-on-surface-variant justify-center text-lg mt-2">
             <span class="material-symbols-outlined text-primary" data-icon="location_on">location_on</span>
-            <span class="font-medium">2225 Pham The Hien, Ho Chi Minh City</span>
+            <span class="font-medium">Ho Chi Minh City, Vietnam</span>
           </div>
 
-          <!-- Row 4: Feedback Button -->
-          <div class="mt-8 w-full flex justify-center pt-10 border-t border-outline-variant/10 max-w-2xl">
-            <button onclick="document.getElementById('feedback-card').classList.remove('hidden'); document.getElementById('feedback-card').scrollIntoView({behavior: 'smooth', block: 'center'})" 
-               class="bg-primary text-on-primary hover:opacity-90 transition-all px-10 py-4 rounded-full font-bold text-xl shadow-lg flex items-center justify-center gap-3 w-fit mx-auto scale-102 active:scale-98">
-              <span class="material-symbols-outlined text-[28px]" data-icon="rate_review">rate_review</span> Leave a Feedback
-            </button>
-          </div>
-        </div>
-      </div>
-
-      <!-- Hidden Interactive Feedback Card -->
-      <div id="feedback-card" class="max-w-4xl mx-auto px-6 mt-10 hidden transition-all duration-500">
-        <div class="bg-surface-container-lowest rounded-[2rem] p-8 md:p-12 shadow-xl border border-outline-variant/20 relative mx-auto text-left">
-          <!-- decorative element -->
-          <div class="absolute top-6 left-6 w-3 h-3 bg-primary rounded-full opacity-50"></div>
-          
-          <div class="mb-8">
-            <h3 class="text-2xl font-extrabold font-headline mb-2 text-on-surface">Your Thoughts</h3>
-            <p class="text-on-surface-variant">Any feedback regarding my resume, portfolio, or potential fit for operations roles is highly appreciated!</p>
-          </div>
-
-          <form class="space-y-6" onsubmit="event.preventDefault(); alert('Your feedback has been submitted successfully! Thank you for your time.'); this.reset(); document.getElementById('feedback-card').classList.add('hidden');">
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-              <div class="space-y-2">
-                <label for="name" class="block text-sm font-semibold text-on-surface">Your Name</label>
-                <input type="text" id="name" class="w-full bg-surface-container rounded-xl border-none focus:ring-2 focus:ring-primary px-5 py-3 text-on-surface outline-none transition-all placeholder-on-surface-variant/50" placeholder="John Doe" required>
-              </div>
-              <div class="space-y-2">
-                <label for="position" class="block text-sm font-semibold text-on-surface">Organization / Role</label>
-                <input type="text" id="position" class="w-full bg-surface-container rounded-xl border-none focus:ring-2 focus:ring-primary px-5 py-3 text-on-surface outline-none transition-all placeholder-on-surface-variant/50" placeholder="HR Manager at XYZ">
-              </div>
-            </div>
-            
-            <div class="space-y-2">
-              <label for="feedback-text" class="block text-sm font-semibold text-on-surface">Your Remarks</label>
-              <textarea id="feedback-text" rows="6" class="w-full bg-surface-container rounded-2xl border-none focus:ring-2 focus:ring-primary px-5 py-4 text-on-surface outline-none transition-all resize-y shadow-inner placeholder-on-surface-variant/50" placeholder="Type your commentary here..." required></textarea>
-            </div>
-            
-            <div class="flex justify-end pt-2 gap-4">
-              <button type="button" onclick="document.getElementById('feedback-card').classList.add('hidden')" class="px-6 py-4 rounded-full font-semibold text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-all">Cancel</button>
-              <button type="submit" class="bg-primary text-on-primary px-8 py-4 rounded-full font-bold hover:bg-primary-dim transition-all flex items-center gap-2 shadow-md hover:shadow-lg focus:ring-2 focus:ring-primary focus:ring-offset-2 scale-102 active:scale-98">
-                <span class="material-symbols-outlined text-sm" data-icon="send">send</span> Send Feedback
-              </button>
-            </div>
-          </form>
         </div>
       </div>
     </section>
@@ -895,16 +689,12 @@
       </div>
       <div class="flex gap-8">
         <a class="text-slate-400 hover:text-[#4c6456] underline-offset-4 hover:underline transition-all duration-500 font-['Inter'] text-sm tracking-wide"
-          href="https://www.facebook.com/hongphong.tan.79" target="_blank" rel="noopener noreferrer">Facebook</a>
-        <a class="text-slate-400 hover:text-[#4c6456] underline-offset-4 hover:underline transition-all duration-500 font-['Inter'] text-sm tracking-wide"
-          href="https://www.instagram.com/poh._.102/" target="_blank" rel="noopener noreferrer">Instagram</a>
-        <a class="text-slate-400 hover:text-[#4c6456] underline-offset-4 hover:underline transition-all duration-500 font-['Inter'] text-sm tracking-wide"
           href="mailto:tanhongphong30@gmail.com">Email</a>
         <a class="text-slate-400 hover:text-[#4c6456] underline-offset-4 hover:underline transition-all duration-500 font-['Inter'] text-sm tracking-wide"
           href="tel:0394254331">Phone</a>
       </div>
       <p class="text-slate-400 font-['Inter'] text-xs">
-        © 2026 Tan Hong Phong. Production Planning &amp; Manufacturing Operations Portfolio.
+        Copyright 2026 Tan Hong Phong. Manufacturing Digitalization Portfolio.
       </p>
     </div>
   </footer>
@@ -912,13 +702,11 @@
     (() => {
       const projects = {
         'bird-nest': {
-          title: 'Autonomous Monitoring Robot & AI-Based Inspection System — Seoul Smart City Prize 2025 & UEH Young Researcher Award 2025',
-          tags: ['Research Project', 'Seoul Smart City Prize 2025 Submission & UEH Young Researcher Award 2025'],
-          skills: ['Robotics', 'Autonomous Navigation', 'Path Planning', 'Process Automation', 'Point Cloud Analysis', 'AI Applications', 'System Design', 'Problem Solving'],
-          result: 'Developed and tested an integrated robotic monitoring system capable of autonomous movement, path planning, obstacle avoidance, AI-supported nest inspection, and automatic charging. The PointNet++ classification experiment achieved approximately 85.5% accuracy across the reported dataset, while performance decreased to around 76.9% in darker conditions, highlighting lighting and sensing robustness as key areas for further improvement.',
-          detailsHtml: `<p>Developed an autonomous robotic monitoring system to address the limitations of manual inspection in dark, humid, and difficult-to-access swiftlet houses, where repeated human entry can be inefficient and disruptive to the operating environment.</p>
-            <p>The project combined <strong>mobile robotics, autonomous navigation, depth sensing, AI-based classification, and automatic charging</strong> to create a more consistent and scalable monitoring approach.</p>
-            <div><p class="font-semibold text-on-surface mb-2">Key Problems Solved</p><ul class="list-disc pl-5 space-y-2"><li>Designed a mobile robotic system to reduce repetitive manual inspection in difficult indoor environments.</li><li>Applied path planning and obstacle-avoidance logic to support autonomous movement inside the monitoring area.</li><li>Developed an adjustable camera mechanism to inspect nests located at different heights and positions.</li><li>Integrated an Intel RealSense D415 depth camera to collect 3D point-cloud data for nest localization and analysis.</li><li>Applied PointNet++ to classify different nest conditions and support AI-based inspection.</li><li>Designed an automatic charging concept so the robot could return to a docking station when battery level became low.</li><li>Connected mobility, sensing, AI inspection, and monitoring into a single automated system concept.</li></ul></div>`,
+          title: 'Autonomous Monitoring Robot & AI-Based Inspection System',
+          tags: ['3D Vision', 'Mobile Robotics', 'UEH Young Researcher Award B'],
+          skills: ['PointNet++', '3D Point Clouds', 'Intel RealSense D415', 'Robot Testing'],
+          result: 'PointNet++ evaluation: 85% recognition accuracy, decreasing to 75% under low-light conditions. The dataset comprised 100 point-cloud files; these are experimental model results, not system-wide field performance.',
+          detailsHtml: `<p>Participated in research, testing, and hands-on operation of autonomous mobile-robotics and AI-based inspection systems.</p><p>The work provided practical exposure to robotic monitoring, system testing, and applied technology.</p>`,
           acknowledgment: 'I sincerely thank my teammates and instructors for their collaboration, feedback, and support throughout the research and development process.',
           media: [
             { type: 'image', src: 'assets/projects/robot_bird_nest/bird-nest-05.jpg' },
@@ -934,12 +722,10 @@
         },
         'picking-robot': {
           title: 'Autonomous Picking Robot — Robot Challenge 2025',
-          tags: ['Competition Project', 'Robot Challenge 2025'],
-          skills: ['Robotics', 'Automation', 'Computer Vision', 'System Testing', 'Workflow Analysis', 'Problem Solving'],
-          result: 'Built and tested a working autonomous picking robot prototype for the competition. The project demonstrated how basic automation and computer vision can be combined to support object identification and task execution.',
-          detailsHtml: `<p>Developed a small autonomous picking robot prototype for Robot Challenge 2025. The project focused on applying robotics and computer vision in a practical competition setting.</p>
-            <p>The system was designed to identify objects, perform basic picking tasks, and test how automated movement and visual recognition could work together in a controlled workflow.</p>
-            <div><p class="font-semibold text-on-surface mb-2">Key Problems Solved</p><ul class="list-disc pl-5 space-y-2"><li>Designed and assembled a robot prototype for autonomous picking tasks.</li><li>Applied computer vision to support object identification during operation.</li><li>Tested the workflow between sensing, movement, and picking actions.</li><li>Improved the prototype through repeated system testing and team iteration.</li></ul></div>`,
+          tags: ['Robotics Software', 'Robot Control', 'Voice Interaction'],
+          skills: ['Robotics Software', 'Robot Control', 'Workflow Automation', 'Voice Interaction'],
+          result: 'Second Prize — Robot Challenge 2025.',
+          detailsHtml: `<p>Developed the main control software for an autonomous picking robot and designed the automated storage and retrieval workflow.</p><p>Integrated DeepSeek-based AI and voice commands to support robot operations.</p>`,
           acknowledgment: 'I am grateful to my teammates and instructors for sharing ideas, testing the concept, and supporting each stage of the project.',
           media: [
             { type: 'image', src: 'assets/projects/robot_chalange/picking-robot-certificate.png' },
@@ -955,14 +741,12 @@
           resources: { projectUrl: '', fileUrl: '' }
         },
         'food-supply-chain': {
-          title: 'AIoT-Based Operational Monitoring & Product Verification — CTD Scholars 2025',
-          tags: ['Team Research Project', 'Award B — CTD Scholars 2025'],
-          skills: ['Operational Monitoring', 'IoT', 'Computer Vision', 'System Integration', 'Data Analysis', 'Real-Time Monitoring', 'AI Applications', 'Research & Experimentation'],
-          result: 'Developed a working MVP connecting sensors, edge AI, API/data processing, and monitoring interfaces. The selected 3D-CNN configuration achieved approximately 94.9% accuracy and 97.9% ROC-AUC in the reported experiments. The IoT pilot also demonstrated stable real-time data collection with 98.27% uptime and 0% packet loss in the test environment.',
-          detailsHtml: `<p>Developed an AIoT-based prototype to address a key problem in cold-chain operations: <strong>physical product conditions and monitoring data may be inaccurate or incomplete before they enter digital traceability systems</strong>.</p>
-            <p>The project combined <strong>IoT sensors, computer vision, AI models, and an information system</strong> to monitor storage conditions, detect abnormal product changes, estimate remaining shelf life, and improve operational visibility across the cold-chain process.</p>
-            <div><p class="font-semibold text-on-surface mb-2">Key Problems Solved</p><ul class="list-disc pl-5 space-y-2"><li>Built a real-time monitoring approach for <strong>temperature and humidity</strong> during storage and transportation.</li><li>Converted temperature history into <strong>Remaining Shelf Life (RSL)</strong> and <strong>Time to Expire (TTE)</strong> indicators to support product-condition monitoring.</li><li>Applied computer vision and AI to identify <strong>abnormal changes and possible product swapping</strong> between different stages of the supply chain.</li><li>Connected sensor and AI outputs into an end-to-end information flow for monitoring, alerting, and traceability.</li><li>Designed the system architecture so verified operational data could later be connected to blockchain-based traceability.</li></ul></div>`,
+          title: 'AIoT-Based Supply Chain Monitoring & Product Verification — CTD Scholars 2025',
+          tags: ['Process Mapping', 'AIoT', 'Computer Vision'],
+          skills: ['Process Mapping', 'AIoT', 'Computer Vision', 'Product Tracking'],
+          result: 'Designed an operational monitoring workflow and led computer-vision classification for product-condition verification and abnormality detection.',
           acknowledgment: 'My sincere thanks go to my teammates and instructors for their valuable contributions, discussion, and guidance during this project.',
+          detailsHtml: `<p>As Team Leader, mapped end-to-end logistics processes and designed an AIoT monitoring workflow integrating sensors, data flows, computer vision, and product tracking.</p><p>Led the computer-vision classification work for product-condition verification and abnormality detection.</p>`,
           media: [
             { type: 'image', src: 'assets/projects/AIoT/aiot-research-03.jpg' },
             { type: 'image', src: 'assets/projects/AIoT/aiot-research-02.jpg' },
@@ -970,19 +754,18 @@
             { type: 'image', src: 'assets/projects/AIoT/aiot-research-01.jpg' },
             { type: 'image', src: 'assets/projects/AIoT/aiot-dashboard-01.png' },
             { type: 'image', src: 'assets/projects/AIoT/aiot-dashboard-02.png' },
-            { type: 'image', src: 'assets/projects/AIoT/aiot-dashboard-03.png' }
+            { type: 'image', src: 'assets/projects/AIoT/aiot-dashboard-03.png' },
+            { type: 'image', src: 'assets/highlights/highlight-06.jpg' }
           ],
           resources: { projectUrl: 'assets/projects/AIoT/CTD.NCKH.SV.2025.DT074 - Tân Hồng Phong - File toàn văn Có GVHD.pdf', fileUrl: '' }
         },
         'scmission-sota': {
-          title: 'Production Planning & End-to-End Operations Optimization — SCMission 2026',
-          tags: ['Team Project', 'Top 20 — SCMission 2026'],
-          skills: ['Production Planning', 'Capacity Analysis', 'Bottleneck Analysis', 'MPS & MRP', 'Production Scheduling', 'Operations Optimization', 'Scenario Analysis', 'Problem Solving'],
-          result: 'Identified production capacity as a major constraint, prioritized high-value demand under shared-resource limitations, and developed a coordinated recovery approach for supply disruption. The project demonstrated how production, inventory, logistics, and service decisions need to be planned together rather than optimized independently.',
-          detailsHtml: `<p>Worked on an end-to-end operations case for a Vietnamese toy manufacturer facing <strong>demand variability, limited production capacity, material constraints, and supply chain disruptions</strong> across the US, UK, and Australia.</p>
-            <p>The project focused on converting customer demand into a feasible operational plan by connecting <strong>production capacity, material availability, inventory, shipment requirements, and service priorities</strong>.</p>
-            <div><p class="font-semibold text-on-surface mb-2">Key Problems Solved</p><ul class="list-disc pl-5 space-y-2"><li>Developed production planning logic for multiple SKUs sharing limited fixture capacity, prioritizing critical demand while identifying production bottlenecks and shortages.</li><li>Connected <strong>MPS, material planning, inventory, and production scheduling</strong> to support a more feasible production plan.</li><li>Analyzed a PCBA quality disruption that temporarily restricted production and redesigned the recovery plan by balancing production continuity, shortage reduction, service level, and recovery cost.</li><li>Extended production output into a distribution plan across multiple markets and DCs, considering shipment timing, container utilization, lead time, and total landed cost.</li><li>Evaluated port-congestion disruption scenarios and compared sea freight, airfreight, and split-shipment recovery options.</li></ul></div>`,
+          title: 'Supply Chain Planning & Distribution Optimization — SCMission 2026',
+          tags: ['MPS/MRP', 'Distribution Planning', 'Power BI'],
+          skills: ['MPS/MRP', 'Capacity Planning', 'Container Loading', 'Distribution Planning', 'Power BI'],
+          result: 'Developed a multi-DC distribution and shipment-visibility solution, achieving 10.3% modeled ocean freight cost savings and identifying disruption-related shipment and inventory risks.',
           acknowledgment: 'I appreciate the support and collaboration of my teammates and instructors throughout the case analysis and dashboard development process.',
+          detailsHtml: `<p>As Team Leader, led integrated supply chain planning for 6 SKUs across 3 export markets, covering 236,356 units, 4 DCs, and 37 unique loads.</p><p>Developed a multi-DC distribution and shipment-visibility solution, identifying disruption-related shipment and inventory risks and modeling 10.3% ocean freight cost savings.</p>`,
           media: [
             { type: 'image', src: 'assets/projects/scmission/scmission-certificate.png' },
             { type: 'image', src: 'assets/projects/scmission/scmission-team-meeting.png' }
@@ -990,13 +773,66 @@
           resources: {
             projectUrl: 'https://drive.google.com/drive/folders/1aTld6rvJhJ_1UjV8ME366eb4pPDkkcmE?usp=sharing',
             projectLabel: 'View Materials',
-            fileUrl: ''
+            fileUrl: 'assets/projects/scmission/dashboard.html'
           }
         }
       };
 
+      const caseSections = {
+        'food-supply-chain': ['AIoT monitoring project integrating sensor data, dashboards and computer-vision evaluation.', 'Operational data needs to be collected, visualized and interpreted reliably before it can support a decision.', 'As team leader, designed the monitoring workflow; built the IoT prototype and dashboard; and led model evaluation.', 'Used ESP8266-DHT11, HTTP APIs and a React dashboard. Evaluated DINOv2 plus 3D-CNN for anomaly detection and analyzed inference latency.'],
+        'picking-robot': ['Warehouse-picking robot prototype developed for Robot Challenge 2025.', 'The team needed to coordinate interface, vision, motion control and device communication in a seven-day build.', 'Developed the control software and system-integration workflow, including vision-to-action modes and voice-assisted interaction.', 'Integrated React, Python/Flask, PySerial, ESP32, PID control, YOLO, OpenCV and NumPy; tested nine shelf positions.'],
+        'scmission-sota': ['Manufacturing production-planning and bottleneck-analysis competition case.', 'Six SKUs shared three fixtures while BOM, inventory and capacity constraints created shortage and recovery decisions.', 'As team leader, built MPS/MRP logic, identified the capacity bottleneck and applied the 8D framework to a PCBA firmware disruption.', 'Linked demand, BOM, inventory and capacity constraints, then revised schedules and fixture allocation for the recovery scenario.'],
+        'bird-nest': ['OpenLAB 3I engineering research experience in robotic monitoring and 3D vision.', 'Robot and computer-vision systems require systematic integration and testing in an applied setting.', 'Contributed to software integration, deep-learning workflows and robotic-system testing.', 'Worked with teammates on autonomous monitoring and 3D vision-based swiftlet-nest monitoring research.']
+      };
+      Object.entries(caseSections).forEach(([id, sections]) => { projects[id].detailsHtml = ['Overview', 'Problem', 'My Contribution', 'Methodology'].map((label, i) => `<h4 class="font-bold text-on-surface">${label}</h4><p>${sections[i]}</p>`).join(''); });
+      projects['scmission-sota'].detailsHtml = '<h4 class="font-bold text-on-surface">Overview</h4><p>Led a manufacturing-planning case for six SKUs sharing three production fixtures.</p><h4 class="font-bold text-on-surface">My Contribution</h4><p>Built MPS and MRP logic, identified the critical capacity constraint, and applied 8D to a PCBA firmware disruption.</p><h4 class="font-bold text-on-surface">Outcome</h4><p>Revised schedules and reallocated shared fixture capacity in a recovery scenario.</p>';
+      projects['scmission-sota'].result = 'Identified fixture capacity as the critical bottleneck behind 44,965 units (51%) of projected shortages; the recovery plan restored modeled SKU A output from zero to 15,000 units per week.';
+      projects['scmission-sota'].resources = { items: [
+        { label: 'Round 2.1 Case Report', url: "assets/projects/scmission/[SCMISSION 2026 - ROUND 2.1] - [SOTA] - 72H CASE ANSWER ROUND 2.1 (2) (2).pdf" },
+        { label: 'Round 2.2 Presentation', url: "assets/projects/scmission/[SCMISSION 2026 - ROUND 2.2] - [SOTA] - 72H CASE ANSWER ROUND 2.2 (2).pdf" },
+        { label: 'Open Dashboard', url: 'assets/projects/scmission/dashboard.html' },
+        { label: 'View Materials', url: 'https://drive.google.com/drive/folders/1aTld6rvJhJ_1UjV8ME366eb4pPDkkcmE?usp=sharing' }
+      ] };
+      projects['food-supply-chain'].result = 'Pilot monitoring achieved 98.27% session uptime and 0% LAN packet loss. Computer-vision evaluation achieved 94.89% accuracy and 0.9789 ROC-AUC on 137 samples.';
+      projects['food-supply-chain'].skills = ['ESP8266-DHT11', 'HTTP APIs', 'React Dashboard', 'DINOv2', '3D-CNN', 'Data Analysis'];
       const cards = [...document.querySelectorAll('.project-card')];
-      const list = cards[0]?.parentElement;
+      cards.forEach(card => {
+        const cover = card.querySelector('.project-card-image');
+        const strip = document.createElement('div');
+        strip.className = 'project-card-strip';
+        strip.setAttribute('aria-hidden', 'true');
+        const stripInner = document.createElement('div');
+        stripInner.className = 'project-card-strip-inner';
+        cover.replaceWith(strip);
+        strip.appendChild(stripInner);
+        cover.alt = '';
+        stripInner.appendChild(cover);
+        const sources = new Set([cover.getAttribute('src')]);
+        const mediaItems = projects[card.dataset.project]?.media || [];
+        const cardMedia = card.dataset.project === 'food-supply-chain'
+          ? [mediaItems.find(media => media.src === 'assets/projects/AIoT/aiot-research-02.jpg'), mediaItems.find(media => media.src === 'assets/highlights/highlight-06.jpg')].filter(Boolean)
+          : mediaItems;
+        cardMedia.forEach(media => {
+          if (sources.size >= 3 || media.type !== 'image' || sources.has(media.src)) return;
+          sources.add(media.src);
+          const image = document.createElement('img');
+          image.src = media.src;
+          image.alt = '';
+          image.loading = 'lazy';
+          image.className = 'project-card-image';
+          stripInner.appendChild(image);
+        });
+        if (stripInner.childElementCount === 1) {
+          stripInner.classList.add('single-image');
+        } else {
+          stripInner.style.gridTemplateRows = `repeat(${stripInner.childElementCount}, minmax(0, 1fr))`;
+        }
+        let startY = 0;
+        let dragged = false;
+        strip.addEventListener('pointerdown', event => { startY = event.clientY; dragged = false; });
+        strip.addEventListener('pointermove', event => { if (Math.abs(event.clientY - startY) > 8) dragged = true; });
+        strip.addEventListener('click', event => { if (dragged) { event.stopPropagation(); dragged = false; } });
+      });
       const detail = document.getElementById('project-detail');
       const title = document.getElementById('project-detail-title');
       const description = document.getElementById('project-detail-description');
@@ -1009,6 +845,7 @@
       const gallery = document.getElementById('project-gallery');
       const thumbs = document.getElementById('project-gallery-thumbs');
       let activeProject = null;
+      let returnFocus = null;
       let activeSlide = 0;
       let galleryTimer = null;
 
@@ -1016,18 +853,26 @@
 
       function renderGallery(project) {
         const slides = project.media || [];
+        const progress = document.getElementById('project-progress');
+        const showProgress = Boolean(project.showProgress);
+        progress.classList.toggle('hidden', !showProgress);
+        progress.classList.toggle('flex', showProgress);
+        gallery.classList.toggle('hidden', showProgress);
+        thumbs.classList.toggle('hidden', showProgress);
+        document.getElementById('project-gallery-caption').classList.toggle('hidden', showProgress);
         activeSlide = 0;
+        gallery.parentElement.classList.toggle('hidden', slides.length === 0 && !project.resources.projectUrl && !project.resources.fileUrl && !(project.resources.items || []).length);
         gallery.innerHTML = slides.map((media, index) => `<div class="project-slide ${index === 0 ? 'is-active' : ''} absolute inset-0 items-center justify-center bg-surface-container-high">${media.type === 'video'
           ? `<video class="w-full h-full object-contain" controls preload="metadata"><source src="${media.src}" type="video/mp4">Your browser does not support video playback.</video>`
           : `<img src="${media.src}" alt="${project.title} — image ${index + 1}" class="w-full h-full object-contain" loading="lazy">`
         }</div>`).join('');
-        thumbs.innerHTML = slides.map((media, index) => `<button type="button" data-slide="${index}" class="gallery-thumb ${index === 0 ? 'is-active' : ''} shrink-0 w-20 h-14 rounded-lg overflow-hidden bg-surface-container-highest" aria-label="View ${media.type} ${index + 1}">${media.type === 'video'
+        thumbs.innerHTML = slides.map((media, index) => `<button type="button" data-slide="${index}" class="gallery-thumb ${index === 0 ? 'is-active' : ''} shrink-0 w-20 h-14 rounded-lg overflow-hidden bg-surface-container-highest" aria-label="View ${media.label || `${media.type} ${index + 1}`}">${media.type === 'video'
           ? '<span class="w-full h-full flex items-center justify-center text-primary"><span class="material-symbols-outlined" data-icon="play_circle">play_circle</span></span>'
           : `<img src="${media.src}" alt="" class="w-full h-full object-cover" loading="lazy">`
         }</button>`).join('');
         thumbs.querySelectorAll('.gallery-thumb').forEach(button => button.addEventListener('click', () => {
           showSlide(Number(button.dataset.slide));
-          startGalleryAutoplay();
+          // Keep the selected evidence visible.
         }));
       }
 
@@ -1043,10 +888,6 @@
         }
       }
 
-      function startGalleryAutoplay() {
-        window.clearInterval(galleryTimer);
-        galleryTimer = window.setInterval(() => showSlide(activeSlide + 1), 4500);
-      }
 
       function openProject(id) {
         const project = projects[id];
@@ -1056,17 +897,19 @@
         description.innerHTML = project.detailsHtml || project.story.map(paragraph => `<p>${paragraph}</p>`).join('');
         result.textContent = project.result;
         acknowledgment.textContent = project.acknowledgment;
-        const resourceItems = [
+        const resourceItems = project.resources.items || [
           { label: project.resources.projectLabel || 'View Project', icon: 'open_in_new', url: project.resources.projectUrl, download: false },
           { label: 'Download File', icon: 'download', url: project.resources.fileUrl, download: true }
-        ].filter(resource => resource.url);
-        links.innerHTML = resourceItems.map(resource => `<a href="${resource.url}" ${resource.download ? 'download' : 'target="_blank" rel="noopener noreferrer"'} class="inline-flex items-center gap-2 px-4 py-3 rounded-xl bg-primary text-on-primary text-sm font-semibold hover:bg-primary-dim transition-colors"><span class="material-symbols-outlined text-base" data-icon="${resource.icon}">${resource.icon}</span>${resource.label}</a>`).join('');
-        resourcesSection.classList.toggle('hidden', resourceItems.length === 0);
+        ];
+        const availableResources = resourceItems.filter(resource => resource.url);
+        links.innerHTML = availableResources.map(resource => `<a href="${resource.url}" ${resource.download ? 'download' : 'target="_blank" rel="noopener noreferrer"'} class="inline-flex items-center gap-2 px-4 py-3 rounded-xl bg-primary text-on-primary text-sm font-semibold hover:bg-primary-dim transition-colors"><span class="material-symbols-outlined text-base" data-icon="${resource.icon || (resource.download ? 'download' : 'open_in_new')}">${resource.icon || (resource.download ? 'download' : 'open_in_new')}</span>${resource.label}</a>`).join('');
+        resourcesSection.classList.toggle('hidden', availableResources.length === 0);
         tags.innerHTML = project.tags.map(tag => pill(tag, 'px-3 py-1 bg-surface-container-highest rounded-full text-xs font-medium text-on-surface-variant')).join('');
-        skills.innerHTML = project.skills.map(skill => pill(skill, 'px-3 py-1 bg-primary-container text-on-primary-container rounded-full text-xs font-medium')).join('');
+        skills.innerHTML = project.skills.length ? project.skills.map(skill => pill(skill, 'px-3 py-1 bg-primary-container text-on-primary-container rounded-full text-xs font-medium')).join('') : '<span>Details awaiting verification.</span>';
         renderGallery(project);
-        startGalleryAutoplay();
+        returnFocus = document.activeElement;
         detail.classList.remove('hidden');
+        document.getElementById('project-detail-close').focus();
         document.body.classList.add('overflow-hidden');
         cards.forEach(card => {
           const selected = card.dataset.project === id;
@@ -1081,6 +924,8 @@
         galleryTimer = null;
         detail.classList.add('hidden');
         document.body.classList.remove('overflow-hidden');
+        gallery.querySelectorAll('video').forEach(video => video.pause());
+        if (returnFocus) returnFocus.focus();
         cards.forEach(card => {
           card.classList.remove('is-selected');
           card.setAttribute('aria-expanded', 'false');
@@ -1089,16 +934,20 @@
 
       cards.forEach(card => {
         card.addEventListener('click', () => openProject(card.dataset.project));
-        card.addEventListener('keydown', event => {
-          if (event.key === 'Enter' || event.key === ' ') {
-            event.preventDefault();
-            openProject(card.dataset.project);
-          }
-        });
       });
       document.getElementById('project-detail-close').addEventListener('click', closeProject);
       detail.addEventListener('click', event => { if (event.target === detail) closeProject(); });
-      document.addEventListener('keydown', event => { if (event.key === 'Escape' && activeProject) closeProject(); });
+      document.addEventListener('keydown', event => {
+        if (!activeProject) return;
+        if (event.key === 'Escape') { closeProject(); return; }
+        if (event.key === 'Tab') {
+          const focusable = [...detail.querySelectorAll('button, a[href], video[controls]')].filter(el => el.offsetParent !== null);
+          if (!focusable.length) return;
+          const first = focusable[0], last = focusable[focusable.length - 1];
+          if (event.shiftKey && document.activeElement === first) { event.preventDefault(); last.focus(); }
+          else if (!event.shiftKey && document.activeElement === last) { event.preventDefault(); first.focus(); }
+        }
+      });
       let touchStartX = null;
       gallery.addEventListener('touchstart', event => { touchStartX = event.changedTouches[0].screenX; }, { passive: true });
       gallery.addEventListener('touchend', event => {
@@ -1106,45 +955,56 @@
         const distance = event.changedTouches[0].screenX - touchStartX;
         if (Math.abs(distance) > 40) {
           showSlide(activeSlide + (distance < 0 ? 1 : -1));
-          startGalleryAutoplay();
+          // Keep the selected evidence visible.
         }
         touchStartX = null;
       }, { passive: true });
     })();
   </script>
+
   <script>
     (() => {
       const strip = document.querySelector('.project-image-strip');
       if (!strip) return;
 
+      const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
       let paused = false;
       let resumeTimer;
+      let previousTime;
+      let scrollRemainder = 0;
       const pause = () => {
         paused = true;
         window.clearTimeout(resumeTimer);
       };
       const resume = () => {
         window.clearTimeout(resumeTimer);
-        resumeTimer = window.setTimeout(() => { paused = false; }, 900);
+        resumeTimer = window.setTimeout(() => { paused = false; }, 1500);
       };
-      const autoScroll = () => {
-        if (!paused && strip.scrollWidth > strip.clientWidth) {
-          if (strip.scrollLeft >= strip.scrollWidth - strip.clientWidth - 1) {
-            strip.scrollLeft = 0;
-          } else {
-            strip.scrollLeft += 0.7;
+      const tick = time => {
+        const elapsed = previousTime === undefined ? 0 : Math.min(time - previousTime, 50);
+        previousTime = time;
+        if (!paused && !reducedMotion.matches && !document.hidden) {
+          const maxScroll = strip.scrollWidth - strip.clientWidth;
+          if (maxScroll > 0) {
+            scrollRemainder += elapsed * 0.035;
+            const pixels = Math.floor(scrollRemainder);
+            if (pixels > 0) {
+              scrollRemainder -= pixels;
+              strip.scrollLeft = strip.scrollLeft >= maxScroll - 1 ? 0 : strip.scrollLeft + pixels;
+            }
           }
         }
-        window.requestAnimationFrame(autoScroll);
+        window.requestAnimationFrame(tick);
       };
-
       strip.addEventListener('mouseenter', pause);
       strip.addEventListener('mouseleave', resume);
       strip.addEventListener('pointerdown', pause);
       strip.addEventListener('pointerup', resume);
-      strip.addEventListener('touchstart', pause, { passive: true });
-      strip.addEventListener('touchend', resume, { passive: true });
-      window.requestAnimationFrame(autoScroll);
+      strip.addEventListener('pointercancel', resume);
+      strip.addEventListener('wheel', () => { pause(); resume(); }, { passive: true });
+      strip.addEventListener('focusin', pause);
+      strip.addEventListener('focusout', resume);
+      window.requestAnimationFrame(tick);
     })();
   </script>
 </body>
